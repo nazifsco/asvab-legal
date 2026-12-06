@@ -16,6 +16,7 @@
 <ul>
 <li><strong>Purchases.</strong> Subscriptions are handled by Apple or Google and by RevenueCat, which records purchase state against an anonymous identifier so that your purchase can be restored. RevenueCat's policy: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
 <li><strong>Usage analytics.</strong> Which screens are used, which buttons are tapped, which paywall was shown, and the kind and length of each practice set started and finished, sent to PostHog under an anonymous identifier, so we can see what helps people study and what does not. No answers, scores or personal details are included, and the screen is never recorded.</li>
+<li><strong>Ad attribution.</strong> If you installed the app after seeing an advertisement, AppsFlyer records that the install came from that advertisement, and whether you later finished onboarding, finished the diagnostic, saw the paywall or started a trial. On Android this uses the Google advertising identifier; on iOS it uses Apple's SKAdNetwork and no advertising identifier at all. No answers, scores or personal details are included. You can turn the advertising identifier off in Android's Settings, under Privacy, Ads. AppsFlyer's policy: <a href="https://www.appsflyer.com/legal/services-privacy-policy/">appsflyer.com/legal/services-privacy-policy</a>.</li>
 <li><strong>Crash reports.</strong> If the app crashes, a report with the device model, OS version and the error is sent to Sentry so we can fix it. Your IP address is not included.</li>
 <li><strong>Feedback and question reports.</strong> If you send feedback or flag a question, the text you write, the question's identifier, the app version and the anonymous purchase identifier are sent to Sentry, our crash-report provider, so we can act on it. Do not include personal information in feedback.</li>
 </ul>
@@ -24,7 +25,7 @@
 <p>With your permission the app schedules local reminders on your device for your study time and, if you start a free trial, a reminder two days before it ends. These are created on the device and are not sent through any server.</p>
 
 <h2>App Tracking Transparency</h2>
-<p>The app does not track you across other companies' apps or websites, does not use the advertising identifier, and never asks for tracking permission.</p>
+<p>The app never asks for tracking permission and never uses your data to target ads at you. On iOS it does not use the advertising identifier at all: ad attribution runs on Apple's SKAdNetwork, which tells an advertiser how a campaign performed without identifying anyone. On Android the Google advertising identifier is shared with AppsFlyer to match an install to the advertisement that produced it. That is ad measurement and nothing else, and you can reset or delete the identifier in Android's Settings.</p>
 
 <h2>Children</h2>
 <p>The app is intended for people preparing to enlist and is not directed at children under 13.</p>
